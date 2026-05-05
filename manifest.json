@@ -1,0 +1,10 @@
+{
+  "name": "Snake App",
+  "short_name": "Snake",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "description": "A mobile and desktop friendly Snake game.",
+  "icons": []
+}
